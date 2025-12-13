@@ -1,3 +1,4 @@
+# Nubrew spec for oh-my-nu, a prompt for Nushell
 {
   repo: nushell/nu_scripts
   package-name: 'oh-my-nu'
