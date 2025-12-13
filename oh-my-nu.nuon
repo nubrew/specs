@@ -1,0 +1,6 @@
+{
+  repo: nushell/nu_scripts
+  package-name: 'oh-my-nu'
+  sparse-options: [ '--no-cone', '--sparse-index', 'modules/prompt/oh-my.nu' ]
+  module-root: 'modules/prompt'
+}
